@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7abbebbb4c8409745b5d52e9084726b1, type: 3}
+  m_Name: PlayerData
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerData
+  slideGravity: 4.587156
+  gravityStrength: -50
+  gravityScale: 5.09684
+  fallGravityMultiplier: 1.5
+  maxFallSpeed: 30
+  fastFallGravityMultiplier: 2.5
+  maxFastFallSpeed: 60
+  runMaxSpeed: 11
+  runAcceleration: 9
+  runAccelAmount: 40.909092
+  runDecceleration: 9
+  runDeccelAmount: 40.909092
+  accelerationInAir: 0.5
+  deccelerationInAir: 0.5
+  doConserveMomentum: 1
+  extraJumps: 0
+  jumpHeight: 4
+  jumpTimeToApex: 0.4
+  jumpForce: 20
+  jumpCutGravityMultiplier: 2.5
+  jumpHangGravityMultiplier: 0.5
+  jumpHangTimeThreshold: 1
+  jumpHangAccelerationMultiplier: 1.1
+  jumpHangMaxSpeedMultiplier: 1.3
+  doTurnOnWallJump: 1
+  wallJumpForce: {x: 12, y: 18}
+  wallJumpRunLerp: 0.6
+  wallJumpTime: 0.2
+  slideSpeed: 0
+  slideAcceleration: 4
+  coyoteTime: 0.2
+  jumpBufferTime: 0.2
+  doTurnOnDash: 1
+  dashAmount: 1
+  dashSpeed: 40
+  dashSleepTime: 0.05
+  dashAttackTime: 0.15
+  dashEndTime: 0.1
+  dashEndSpeed: {x: 8, y: 0}
+  dashEndRunLerp: 0.5
+  dashRefillTime: 0.5
+  dashBufferTime: 0.15
+  dropDownDuration: 0.25
